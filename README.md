@@ -103,11 +103,6 @@
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=krisha0530&label=Profile%20Views&color=ff69b4&style=flat"/>
-</p>
-
----
 
 <!-- 🌸 Footer Wave -->
 <p align="center">
